@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1051-height-checker](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1051-height-checker/) | Easy |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1051-height-checker](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1051-height-checker/) | Easy |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [2418-sort-the-people](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/2418-sort-the-people/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Simulation
@@ -224,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/sheetalgupta-cse/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
