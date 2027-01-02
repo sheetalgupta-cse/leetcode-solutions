@@ -1,4 +1,3 @@
-
 class Solution:
     def sortArray(self, nums):
         n = len(nums)
